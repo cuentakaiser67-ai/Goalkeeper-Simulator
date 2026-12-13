@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>GOALKEEPER SIMULATOR</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<canvas id="c"></canvas>
+<div id="hud"><span id="h"></span><button id="ps">⏸</button><button id="v">👁</button><button id="x">✕</button></div>
+<div id="b"></div>
+<div id="ctl">
+<div id="joy"><i></i></div>
+<div id="jb"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div><div id="zm"><b id="zi">+</b><b id="zo">−</b></div>
+</div>
+<div id="m"></div>
+<script src="js/vendor/three.min.js"></script>
+<script src="js/content.js"></script>
+<script src="js/game.js"></script>
+<script>if('serviceWorker' in navigator&&location.protocol.indexOf('http')==0)navigator.serviceWorker.register('sw.js').catch(function(){});</script>
+</body></html>
